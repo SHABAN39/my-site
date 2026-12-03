@@ -1,15 +1,103 @@
-<!-- 1) حط السطور دي جوه <head> في index.html (وفي order/restaurant/clinic لو عايزهم كمان) -->
-<link rel="manifest" href="manifest.json">
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#050D1A">
-<link rel="apple-touch-icon" href="icons/icon-192.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="SMAF IT">
+<title>سياسة الخصوصية | SMAF IT</title>
+<meta name="description" content="سياسة الخصوصية الخاصة بموقع وتطبيق SMAF IT">
+<style>
+  :root{--bg:#050D1A;--card:#0d1a2e;--text:#e8eef7;--muted:#9fb0c8;--accent:#2b7fff;--line:#1c2d47}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;line-height:1.9}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 18px 60px}
+  header{display:flex;align-items:center;gap:12px;margin-bottom:24px}
+  .logo{width:44px;height:44px;border-radius:12px;background:var(--accent);display:grid;place-items:center;font-weight:700;font-size:1.4rem}
+  header b{display:block}
+  header span{color:var(--muted);font-size:.8rem}
+  h1{font-size:1.6rem;margin:0 0 4px}
+  .date{color:var(--muted);font-size:.9rem;margin-bottom:24px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:14px}
+  h2{font-size:1.1rem;margin:0 0 8px;color:#fff}
+  p,li{color:var(--text);margin:0 0 8px}
+  ul{margin:0;padding-inline-start:20px}
+  a{color:var(--accent)}
+  .back{display:inline-block;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">S</div>
+    <div><b>SMAF IT</b><span>Smart · Modern · Apps · Future</span></div>
+  </header>
 
-<!-- 2) حط السكريبت ده قبل </body> مباشرة -->
-<script>
-  if ('serviceWorker' in navigator) {
-    window.addEventListener('load', () => {
-      navigator.serviceWorker.register('sw.js').catch(console.error);
-    });
-  }
-</script>
+  <h1>سياسة الخصوصية</h1>
+  <div class="date">آخر تحديث: 3 ديسمبر 2026</div>
+
+  <section>
+    <h2>مقدمة</h2>
+    <p>SMAF IT بيقدم أنظمة برمجية لمراكز الصيانة والشركات الصغيرة. السياسة دي بتوضح إيه البيانات اللي ممكن نستلمها لما تستخدم موقعنا أو تطبيقنا، وبنستخدمها في إيه.</p>
+  </section>
+
+  <section>
+    <h2>البيانات اللي بنجمعها</h2>
+    <p>بنستلم بس البيانات اللي انت بتدخلها بنفسك في النماذج:</p>
+    <ul>
+      <li>الاسم</li>
+      <li>رقم الموبايل</li>
+      <li>نوع النشاط ووصف مختصر لطلبك</li>
+      <li>بيانات الطلب أو الحجز في النماذج التجريبية (زي نوع الخدمة والمنطقة والموعد)</li>
+    </ul>
+    <p>مفيش حسابات تسجيل دخول في النسخة الحالية، ومش بنطلب بيانات دفع.</p>
+  </section>
+
+  <section>
+    <h2>إزاي بنستخدم بياناتك</h2>
+    <ul>
+      <li>للرد على طلبك والتواصل معاك بخصوص النسخة التجريبية أو الخدمة.</li>
+      <li>لتنفيذ الطلب أو الحجز اللي سجلته.</li>
+      <li>لتحسين خدماتنا.</li>
+    </ul>
+    <p>بنرسل بيانات النماذج عن طريق واتساب، فاستخدامك له بيخضع كمان لسياسة خصوصية واتساب.</p>
+  </section>
+
+  <section>
+    <h2>مشاركة البيانات</h2>
+    <p>مش بنبيع بياناتك ولا بنأجرها لأي جهة. مش بنشاركها مع طرف تالت إلا لو ده مطلوب قانونيًا.</p>
+  </section>
+
+  <section>
+    <h2>التخزين على جهازك</h2>
+    <p>التطبيق بيحفظ نسخة من صفحاته على جهازك (كاش) عشان يفتح أسرع ويشتغل لو النت ضعيف. الملفات دي مش بتحتوي على بياناتك الشخصية، وتقدر تمسحها من إعدادات المتصفح أو التطبيق في أي وقت.</p>
+  </section>
+
+  <section>
+    <h2>حماية البيانات</h2>
+    <p>بنتعامل مع بياناتك بحرص، والموقع شغال على اتصال مشفر (HTTPS). ومع ذلك مفيش نقل بيانات عبر الإنترنت آمن بنسبة 100%.</p>
+  </section>
+
+  <section>
+    <h2>حقوقك</h2>
+    <p>تقدر في أي وقت تطلب منا نراجع بياناتك أو نعدلها أو نحذفها، بمراسلتنا على بيانات التواصل تحت.</p>
+  </section>
+
+  <section>
+    <h2>الأطفال</h2>
+    <p>خدماتنا موجهة لأصحاب الأعمال، ومش بنجمع بيانات الأطفال عن قصد.</p>
+  </section>
+
+  <section>
+    <h2>تعديل السياسة</h2>
+    <p>ممكن نحدّث السياسة دي من وقت للتاني، وهيتغير تاريخ "آخر تحديث" فوق عند أي تعديل.</p>
+  </section>
+
+  <section>
+    <h2>تواصل معنا</h2>
+    <p>البريد: <a href="mailto:tyer2265@gmail.com">tyer2265@gmail.com</a></p>
+    <p>واتساب: <a href="https://wa.me/201004869385">0100 486 9385</a></p>
+    <a class="back" href="./">← الرجوع للموقع</a>
+  </section>
+</div>
+</body>
+</html>
